@@ -1,5 +1,14 @@
 # MerQuR+: Değişiklik Günlüğü
 
+## 4.2.1 (2026-12-31)
+
+> "Çalışmadan, yorulmadan, üretmeden rahat yaşamak isteyen toplumlar; önce haysiyetlerini sonra hürriyetlerini ve daha sonra da istiklal ve istikballerini kaybetmeye mahkûmdurlar."
+> — Mustafa Kemal Atatürk
+
+- **Temel sürüm:** ücretsiz MerQur 3.2.1.
+- **Açıklama sekmesi (yeni):** seçili analizin ya da şablonun Başvuru Kitabı bölümü programın içinde, internet gerekmeden okunur. Parametre tablolarında her seçeneğin sonuca etkisi ve yorumu yazar; bir hakemin sorgulayacağı kavramlar vurgulanır. Şablon bölümleri Türkçedir; öteki dillerde şablonun İngilizce özeti ve girdi tablosu gösterilir.
+- Hesaplanan sonuçlar ve rapor çıktıları 4.2.0 ile aynıdır.
+
 ## 4.2.0 (2026-12-31)
 
 > "Çalışmadan, yorulmadan, üretmeden rahat yaşamak isteyen toplumlar; önce haysiyetlerini sonra hürriyetlerini ve daha sonra da istiklal ve istikballerini kaybetmeye mahkûmdurlar."
