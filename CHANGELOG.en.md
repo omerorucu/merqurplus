@@ -1,5 +1,14 @@
 # MerQuR+: Changelog
 
+## 4.2.1 (2026-12-31)
+
+> "Societies that wish to live in comfort without working, without tiring and without producing are doomed to lose first their dignity, then their freedom, and then their independence and their future."
+> — Mustafa Kemal Atatürk
+
+- **Base version:** free MerQur 3.2.1.
+- **Explanation tab (new):** the Reference Book chapter of the selected analysis or template is read inside the program, offline. Parameter tables state how each option affects and should be read in the results; the concepts a reviewer would question are highlighted. Template chapters are in Turkish; in other languages an English summary of the template with its input table is shown.
+- Computed results and report exports are the same as in 4.2.0.
+
 ## 4.2.0 (2026-12-31)
 
 > "Societies that wish to live in comfort without working, without tiring and without producing are doomed to lose first their dignity, then their freedom, and then their independence and their future."
