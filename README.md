@@ -15,14 +15,14 @@
 
 ---
 
-![Version](https://img.shields.io/badge/version-4.0.0-5B21B6?style=flat-square)
-![Base](https://img.shields.io/badge/base%20MerQur-3.0.0-7C3AED?style=flat-square)
+![Version](https://img.shields.io/badge/version-4.2.0-5B21B6?style=flat-square)
+![Base](https://img.shields.io/badge/base%20MerQur-3.2.0-7C3AED?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-blue?style=flat-square)
 ![Languages](https://img.shields.io/badge/i18n-TR%20%7C%20EN%20%7C%20ES-success?style=flat-square)
 ![Templates](https://img.shields.io/badge/validated%20templates-251%20in%2026%20categories-5B21B6?style=flat-square)
 ![Free](https://img.shields.io/badge/free%20to%20use-commercial%20use%20by%20permission-green?style=flat-square)
 
-**[⬇ Download MerQuR+ 4.0.0 for Windows](https://github.com/omerorucu/merqurplus/releases/latest)**
+**[⬇ Download MerQuR+ 4.2.0 for Windows](https://github.com/omerorucu/merqurplus/releases/latest)**
 
 </div>
 
@@ -31,7 +31,7 @@
 ## 🔍 What is MerQuR+?
 
 **MerQuR+** is built on [MerQur](https://github.com/omerorucu/merqur) and is free to use. It contains
-**everything in MerQur 3.0.0** (184 form-based analyses, 7 map methods, APA 7 reports) and adds
+**everything in MerQur 3.2.0** (196 form-based analyses, 7 map methods, APA 7 reports) and adds
 **251 validated analysis templates**, a **Code tab** and a **Qualitative tab** for analyses that a form cannot express:
 advanced econometrics, clinical prediction, phylogenetics, forest tree breeding, custom models, simulations and more.
 
@@ -92,6 +92,7 @@ Start-menu icon. Installing or removing one does not affect the other.
 - **Intercoder agreement**: Cohen's and Fleiss' kappa, Krippendorff's alpha, Gwet's AC1, Light's kappa, word-level agreement and unitizing alpha, with a reconciliation screen.
 - **Text analyses**: word frequency, n-grams, TF-IDF, KWIC and dictionary analysis with Turkish preprocessing; search hits can be coded.
 - **Correspondence analysis and co-occurrence networks** of words and codes (centrality measures, maximum spanning tree, Walktrap communities), with PNG/SVG figures.
+- **REFI-QDA exchange:** open and export projects (`.qdpx`) and codebooks (`.qdc`) to move work to and from other qualitative analysis programs; what the standard cannot carry is listed in a report.
 - Results are checked against R; six qualitative R templates (Reinert, LDA, correspondence analysis, co-occurrence network, word frequency and KWIC, dictionary analysis) extend the analysis.
 
 ### 🧾 Software and citations, for your methods section
@@ -136,7 +137,7 @@ macOS and Linux builds of MerQuR+ are not available yet. MerQur runs on all thre
 
 ## 📥 Installation and updates
 
-1. Download **`MerQuRPlus-4.0.0-windows-x64-Setup.exe`** from the [latest release](https://github.com/omerorucu/merqurplus/releases/latest).
+1. Download **`MerQuRPlus-4.2.0-windows-x64-Setup.exe`** from the [latest release](https://github.com/omerorucu/merqurplus/releases/latest).
 2. Run the installer. The publisher is shown as **Ömer Kamil Örücü** (code-signed).
 3. On first start, read and accept the **MerQuR+ user agreement**.
 
@@ -168,7 +169,7 @@ agreement, release notes).
 
 ## 📖 Citation
 
-> Örücü, Ö. K. (2026). *MerQuR+: Integrated Academic Data Analysis and Reporting Platform* (Version 4.0.0; base version 3.0.0) [Computer software]. https://doi.org/10.53463/merqur.2026001
+> Örücü, Ö. K. (2026). *MerQuR+: Integrated Academic Data Analysis and Reporting Platform* (Version 4.2.0; base version 3.2.0) [Computer software]. https://doi.org/10.53463/merqur.2026001
 
 Please also cite the R packages and programs listed in the "Software and citations" section of your results.
 
@@ -181,8 +182,8 @@ Registered work: T.C. Ministry of Culture and Tourism, registration no. **2026/1
 
 ## MerQuR+ nedir?
 
-**MerQuR+**, [MerQur](https://github.com/omerorucu/merqur) üzerine kuruludur ve ücretsizdir. **MerQur 3.0.0'ın
-tamamını** (184 form tabanlı analiz, 7 harita yöntemi, APA 7 raporları) içerir; buna **251 doğrulanmış
+**MerQuR+**, [MerQur](https://github.com/omerorucu/merqur) üzerine kuruludur ve ücretsizdir. **MerQur 3.2.0'ın
+tamamını** (196 form tabanlı analiz, 7 harita yöntemi, APA 7 raporları) içerir; buna **251 doğrulanmış
 analiz şablonu**, formla ifade edilemeyen analizler için bir **Kod sekmesi** ve bir **Nitel sekme** ekler.
 
 **MerQuR+'nın getirdikleri**
@@ -199,6 +200,7 @@ analiz şablonu**, formla ifade edilemeyen analizler için bir **Kod sekmesi** v
   - diğer: oran meta-analizi, RI-CLPM, dialel, karışım deneyleri, uzay-zaman krigingi.
 - **Parametre ayarları penceresi:** yöntemin anlamlı bütün seçenekleri Değişkenler, Model, Seçenekler, Gelişmiş ve Çıktı sekmelerinde ayarlanabilir. Toplam 3877 parametre var. **Tamam ve çalıştır** analizi bu ayarlarla çalıştırır.
 - **Nitel sekme:** görüşme ve belgeleri (TXT, DOCX, PDF, ODT, RTF, CSV, XLSX) `.mqn` projesinde kodlama; kod ağacı, notlar, öznitelikler, Boolean sorgu, Framework matrisi ve Joint Display; kodlayıcılar arası uyum (Cohen ve Fleiss κ, Krippendorff α, Gwet AC1, Light κ, sözcük birimli uyum, birimlendirme α) ve uzlaşma ekranı; sözcük sıklığı, n-gram, TF-IDF, KWIC ve sözlük analizi (Türkçe ön işleme); sözcük ve kodların uygunluk analizi ve birlikte geçme ağları. Sonuçlar R ile karşılaştırıldı.
+- **REFI-QDA değişimi:** projeler (`.qdpx`) ve kod kitapları (`.qdc`) içe ve dışa aktarılır; böylece çalışma başka nitel analiz programlarına taşınabilir ya da onlardan alınabilir. Standardın taşıyamadığı bilgiler raporda listelenir.
 - **MrBayes 3.2.9 birlikte gelir:** Bayesçi filogeni ek kurulum gerektirmez.
 - **Yazılım ve atıflar:** her koşuda MerQuR+, R/Python ve kullanılan paketler sürümleri ve resmî atıflarıyla listelenir; makalenin yöntem bölümüne doğrudan yapıştırılabilir. `.mqs` betiği farklı paket sürümleriyle yeniden çalıştırılırsa uyarı verilir.
 - **Kod sekmesi:** gömülü Python 3.13, bilgisayardaki R 4.5.x; `mq` modülüyle MerQur motorları koddan çağrılır.
@@ -207,14 +209,14 @@ analiz şablonu**, formla ifade edilemeyen analizler için bir **Kod sekmesi** v
 
 **Sistem gereksinimleri:** Windows 10/11 64 bit, yaklaşık 1.5 GB disk. R şablonları (251'in 221'i) için R 4.3 ya da üstü gerekir; kurulum programı R'yi, Rtools'u ve şablonların kullandığı R paketlerini indirip kurabilir (internet bağlantısı gerekir; atlanabilir). Program yalnız **Yardım → Güncellemeleri Denetle** dediğinizde ağa çıkar ve hiçbir veri göndermez.
 
-**Kurulum ve güncelleme:** [Son sürümden](https://github.com/omerorucu/merqurplus/releases/latest) `MerQuRPlus-4.0.0-windows-x64-Setup.exe` indirilir ve çalıştırılır. Yeni sürüm mevcut kurulumun üzerine kurulur; ayarlar ve şablonlar korunur.
+**Kurulum ve güncelleme:** [Son sürümden](https://github.com/omerorucu/merqurplus/releases/latest) `MerQuRPlus-4.2.0-windows-x64-Setup.exe` indirilir ve çalıştırılır. Yeni sürüm mevcut kurulumun üzerine kurulur; ayarlar ve şablonlar korunur.
 
 **Kullanım koşulları:** MerQuR+ ücretsizdir; herkes kayıt olmadan kurup kullanabilir. **Ticari kullanım yazılı izne bağlıdır** (kullanıcı sözleşmesi, Madde 6). Kaynak kod kapalıdır; ücretsiz olmak açık kaynak anlamına gelmez. Dağıtım yetkili dağıtıcı **Sekizgen Academy** aracılığıyla yapılır.
 Ticari kullanım izni için: [info@sekizgenacademy.com](mailto:info@sekizgenacademy.com) · [sekizgenacademy.com](https://sekizgenacademy.com) · Sözleşme: [EULA-MerQuRPlus-TR.md](EULA-MerQuRPlus-TR.md)
 
 **Üçüncü taraf yazılım:** MrBayes 3.2.9 (GNU GPL v3) ayrı bir program olarak birlikte gelir; değiştirilmemiş kaynak kodu kurulum klasöründedir.
 
-**Atıf:** Örücü, Ö. K. (2026). *MerQuR+: Bütünleşik Akademik Veri Analizi ve Raporlama Platformu* (Sürüm 4.0.0; temel sürüm 3.0.0) [Bilgisayar yazılımı]. https://doi.org/10.53463/merqur.2026001 — Sonuçlardaki "Yazılım ve atıflar" bölümünde listelenen paketlere de atıf yapılması rica olunur.
+**Atıf:** Örücü, Ö. K. (2026). *MerQuR+: Bütünleşik Akademik Veri Analizi ve Raporlama Platformu* (Sürüm 4.2.0; temel sürüm 3.2.0) [Bilgisayar yazılımı]. https://doi.org/10.53463/merqur.2026001 — Sonuçlardaki "Yazılım ve atıflar" bölümünde listelenen paketlere de atıf yapılması rica olunur.
 
 </details>
 
