@@ -1,5 +1,17 @@
 # MerQuR+: Changelog
 
+## 4.2.0 (2026-12-31)
+
+> "Societies that wish to live in comfort without working, without tiring and without producing are doomed to lose first their dignity, then their freedom, and then their independence and their future."
+> — Mustafa Kemal Atatürk
+
+- **Base version:** free MerQur 3.2.0 (196 form-based analyses; case selection, data weights, split by groups). Result-changing fixes of 3.2.0 and earlier also apply in MerQuR+; the list is in the MerQur changelog.
+- **REFI-QDA exchange (new):** projects (.qdpx) and codebooks (.qdc) are imported and exported in the Qualitative tab; information that cannot be carried is listed in a report.
+- **Data selection:** templates, the Code tab and the code step in scripts apply the Data tab filter and missing-value codes; global weights and split are not applied to templates, and every card says so.
+- **Qualitative module:** improvements to the framework matrix, codebook, attributes, text analysis and report.
+- **Results that may change:** the code set of a theme includes sub-themes and sub-codes; discarded themes leave the outputs; code density and speaker-turn co-occurrence count participant text only; report quotes are chosen in natural order across documents; text attributes and ordinal levels are read by the rules of the Data tab.
+- Template library: 251 templates in 26 categories.
+
 ## 4.0.0 (2026-12-22) — first release
 
 > "Societies that wish to live in comfort without working, without tiring and without producing are doomed to lose first their dignity, then their freedom, and then their independence and their future."
