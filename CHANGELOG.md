@@ -1,5 +1,17 @@
 # MerQuR+: Değişiklik Günlüğü
 
+## 4.2.0 (2026-12-31)
+
+> "Çalışmadan, yorulmadan, üretmeden rahat yaşamak isteyen toplumlar; önce haysiyetlerini sonra hürriyetlerini ve daha sonra da istiklal ve istikballerini kaybetmeye mahkûmdurlar."
+> — Mustafa Kemal Atatürk
+
+- **Temel sürüm:** ücretsiz MerQur 3.2.0 (196 form tabanlı analiz; vaka seçimi, veri ağırlığı, gruplara bölme). 3.2.0 ve öncesindeki sonucu değiştiren düzeltmeler MerQuR+'ta da geçerlidir; liste MerQur değişiklik listesindedir.
+- **REFI-QDA değişimi (yeni):** Nitel sekmesinde projeler (.qdpx) ve kod kitapları (.qdc) içe ve dışa aktarılır; taşınamayan bilgiler raporda listelenir.
+- **Veri seçimi:** şablonlar, Kod sekmesi ve betik kod adımı Veri sekmesindeki filtreyi ve eksik değer kodlarını uygular; genel ağırlık ve bölme şablonlara uygulanmaz ve bu her kartta yazar.
+- **Nitel modül:** çerçeve matrisi, kod kitabı, öznitelikler, metin çözümlemesi ve raporda iyileştirmeler.
+- **Sonucu değişebilenler:** tema kod kümesi alt temaları ve alt kodları da kapsar; "bırakıldı" temaları çıktılardan çıkar; kod yoğunluğu ve konuşma sırası birlikte geçme yalnız katılımcı metnini sayar; rapordaki alıntılar doğal sırayla ve belgelere dağıtılarak seçilir; metin öznitelikleri ve sıralı düzeyler Veri sekmesindeki kuralla okunur.
+- Şablon kütüphanesi: 26 kategoride 251 şablon.
+
 ## 4.0.0 (2026-12-22) — ilk sürüm
 
 > "Çalışmadan, yorulmadan, üretmeden rahat yaşamak isteyen toplumlar; önce haysiyetlerini sonra hürriyetlerini ve daha sonra da istiklal ve istikballerini kaybetmeye mahkûmdurlar."
